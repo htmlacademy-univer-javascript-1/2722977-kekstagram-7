@@ -1396,6 +1396,18 @@ main {
   display: none;
 }
 /* Сообщения проверки формы загрузки. */
+.load-error {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  padding: 20px;
+  background-color: #b3261e;
+  color: #ffffff;
+  text-align: center;
+}
+
 .img-upload__error {
   margin: 6px 0 12px;
   color: #ff6d6d;
