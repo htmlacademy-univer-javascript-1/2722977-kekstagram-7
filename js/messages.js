@@ -18,6 +18,7 @@ const showMessage = (type) => {
     }
   });
   document.body.appendChild(message);
+  closeButton.focus();
 };
 
 const showLoadError = () => {
